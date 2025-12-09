@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+    <meta charset="UTF-8">
+    <title>ماشین حساب حرفه‌ای</title>
+
+    <style>
+        body {
+            font-family: sans-serif;
+            background: #1e1e1e;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .calculator {
+            width: 290px;
+            background: #2b2b2b;
+            padding: 20px;
+            border-radius: 15px;
+        }
+
+        #display {
+            width: 100%;
+            height: 55px;
+            border: none;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            font-size: 26px;
+            text-align: right;
+            background: #000;
+            color: #00ff90;
+        }
+
+        .row { display: flex; justify-content: center; }
+
+        .btn {
+            width: 60px;
+            height: 60px;
+            margin: 5px;
+            font-size: 20px;
+            border-radius: 10px;
+        }
+        .btn2 {
+            width: 60px;
+            height: 60px;
+            margin: 5px;
+            font-size: 20px;
+            border-radius: 10px;
+        }
+
+        .btn-op { background: #ff9500; color: white; }
+        .btn-clear { background: #ff3b30; color: white; }
+        .btn-eq { background: #34c759; color: white; }
+    </style>
+</head>
+
+<body>
+<div class="calculator">
+    <input type="text" id="display" disabled>
+
+    <div class="row">
+        <button class="btn-clear btn2" onclick="clearDisplay()">C</button>
+        <button class="btn-op btn2">÷</button>
+        <button class="btn-op btn2">×</button>
+        <button class="btn-op btn2">−</button>
+    </div>
+
+    <div class="row">
+        <button class="btn">7</button>
+        <button class="btn">8</button>
+        <button class="btn">9</button>
+        <button class="btn-op btn2">+</button>
+    </div>
+
+    <div class="row">
+        <button class="btn">4</button>
+        <button class="btn">5</button>
+        <button class="btn">6</button>
+        <button class="btn-eq btn2" onclick="calculate()">=</button>
+    </div>
+
+    <div class="row">
+        <button class="btn">1</button>
+        <button class="btn">2</button>
+        <button class="btn">3</button>
+        <button class="btn">0</button>
+    </div>
+
+    <div class="row">
+        <button class="btn" style="width: 100%;">.</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
